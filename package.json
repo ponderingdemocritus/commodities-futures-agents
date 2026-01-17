@@ -1,0 +1,26 @@
+{
+  "name": "commodities-futures-agents",
+  "version": "1.0.0",
+  "description": "Comprehensive suite of 10 production-ready Lucid Agents for commodities futures trading",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "bun run --filter '*' build",
+    "test": "bun run --filter '*' test",
+    "type-check": "bun run --filter '*' type-check",
+    "dev:all": "bun run --filter '*' dev",
+    "clean": "bun run --filter '*' clean"
+  },
+  "keywords": [
+    "commodities",
+    "futures",
+    "trading",
+    "lucid-agents",
+    "ai",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT"
+}

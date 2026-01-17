@@ -1,0 +1,39 @@
+{
+  "name": "@commodities-futures/spread-scout-agent",
+  "version": "1.0.0",
+  "description": "Identifies arbitrage opportunities and profitable spread trades across multiple commodity exchanges with real-time execution signals",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "test": "bun test",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@lucid-agents/core": "latest",
+    "@lucid-agents/hono": "latest",
+    "@lucid-agents/http": "^1.9.7",
+    "@lucid-agents/payments": "^2.0.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.0.0",
+    "@types/node": "^20.10.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  },
+  "keywords": [
+    "lucid-agents",
+    "commodities",
+    "futures",
+    "spread-trading",
+    "arbitrage",
+    "trading",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT"
+}

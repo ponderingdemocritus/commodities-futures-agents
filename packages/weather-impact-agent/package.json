@@ -1,0 +1,38 @@
+{
+  "name": "@commodities-futures/weather-impact-agent",
+  "version": "1.0.0",
+  "description": "Lucid Agent for tracking weather patterns and forecasts to predict agricultural commodity price movements",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "test": "bun test",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "lucid-agent",
+    "weather",
+    "agriculture",
+    "commodities",
+    "trading",
+    "forecasting"
+  ],
+  "dependencies": {
+    "@lucid-agents/core": "latest",
+    "@lucid-agents/hono": "latest",
+    "@lucid-agents/http": "^1.9.7",
+    "@lucid-agents/payments": "^2.0.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^20.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  },
+  "author": "",
+  "license": "MIT"
+}

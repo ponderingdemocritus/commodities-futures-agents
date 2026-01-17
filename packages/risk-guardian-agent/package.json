@@ -1,0 +1,38 @@
+{
+  "name": "@commodities-futures-agents/risk-guardian-agent",
+  "version": "1.0.0",
+  "description": "Automated position sizing and stop-loss management based on account equity, volatility (ATR), and risk/reward ratios",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "bun build src/server.ts --outdir=dist --target=bun",
+    "dev": "bun run --watch src/server.ts",
+    "start": "bun run src/server.ts",
+    "test": "bun test",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "lucid-agent",
+    "commodities",
+    "futures",
+    "risk-management",
+    "position-sizing",
+    "stop-loss",
+    "trading"
+  ],
+  "dependencies": {
+    "@lucid-agents/core": "latest",
+    "@lucid-agents/hono": "latest",
+    "@lucid-agents/http": "^1.9.7",
+    "@lucid-agents/payments": "^2.0.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  },
+  "license": "MIT"
+}

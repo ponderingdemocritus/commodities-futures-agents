@@ -1,0 +1,40 @@
+{
+  "name": "@commodities-futures-agents/cftc-compliance-agent",
+  "version": "1.0.0",
+  "description": "Automates CFTC reporting requirements, monitors position limits, and tracks regulatory updates for compliance",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "test": "bun test",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "lucid-agent",
+    "commodities",
+    "futures",
+    "cftc",
+    "compliance",
+    "regulatory-reporting",
+    "position-limits",
+    "large-trader-reporting"
+  ],
+  "dependencies": {
+    "@lucid-agents/core": "latest",
+    "@lucid-agents/hono": "latest",
+    "@lucid-agents/http": "^1.9.7",
+    "@lucid-agents/payments": "^2.0.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.0.0",
+    "@types/node": "^20.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  },
+  "license": "MIT"
+}
